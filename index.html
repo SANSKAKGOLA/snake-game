@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="scoreboard">
+            <div class="score-item">
+                <span class="label">Score:</span>
+                <span id="score" class="value">0000</span>
+            </div>
+            <div class="score-item">
+                <span class="label">High Score:</span>
+                <span id="high-score" class="value">0000</span>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <div id="game-grid"></div>
+            <div id="game-over" class="game-over hidden">
+                <h2>Game Over!</h2>
+                <p>Your Score: <span id="final-score">0000</span></p>
+                <button id="restart-btn" class="restart-btn">Play Again</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-row">
+                <button id="up" class="control-btn">▲</button>
+            </div>
+            <div class="control-row">
+                <button id="left" class="control-btn">◀</button>
+                <button id="down" class="control-btn">▼</button>
+                <button id="right" class="control-btn">▶</button>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p>Use arrow keys or WASD to move</p>
+            <p>Eat food to grow and score points!</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
